@@ -1,0 +1,17 @@
+
+# HTTP Requests - for fetching Bible verses from API
+requests>=2.31.0
+
+# Document Processing - for Word document generation (optional, Pandoc is primary)
+python-docx>=1.1.0
+
+# Note: Additional system dependencies required:
+# - Pandoc (for markdown to DOCX/PDF conversion)
+#   Install: sudo apt-get install pandoc (Linux)
+#           brew install pandoc (macOS)
+#           Download from https://pandoc.org/installing.html (Windows)
+#
+# - LaTeX (for PDF generation via Pandoc)
+#   Install: sudo apt-get install texlive-xetex (Linux)
+#           brew install basictex (macOS)
+#           Download from https://www.latex-project.org/get/ (Windows)
